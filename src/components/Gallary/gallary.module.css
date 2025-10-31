@@ -1,0 +1,68 @@
+ .container{
+height:100vh;
+width:100%;
+background-color: rgba(10, 28, 27, 1);
+overflow: hidden;
+font-family: poppins,sans-serif;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: space-between;
+padding: 1rem;
+}
+.heading{
+color:white;
+position: relative;
+font-size: 5rem;
+text-align: center;
+margin-top: 2rem;
+}
+
+.heading::after,.heading::before{
+content: "";
+position: absolute;
+background-color: white;
+height: 2px;
+}
+.heading::after{
+bottom:0;
+width:5rem;
+right:45%;
+}
+.heading::before{
+top:0;
+width:5rem;
+}
+
+
+.swipwrCnt{
+width: 100%;
+height: 50rem;
+display:flex;
+align-items: center;
+justify-content: center;
+}
+:global(.mySwiper) {
+width: 100%;
+height: 30rem;
+}
+:global(.mySwiper .swiper-slide){
+  width: 20rem ;
+  height: 30rem ;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+:global(.mySwiper .swiper-slide img) {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  border-radius: 1rem;
+}
+
+
+.para{
+color:white;
+font-size: 1.5rem;
+width:35rem;
+text-align: center;
+}

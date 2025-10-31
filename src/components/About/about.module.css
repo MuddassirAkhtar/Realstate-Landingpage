@@ -1,0 +1,195 @@
+.container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+.about1{
+  width:100%;
+  background: linear-gradient(
+    rgba(0, 0, 0, 1),
+    rgba(4, 40, 40, 1),
+    rgba(29, 147, 147, 1)
+  );
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 2rem;
+  overflow: hidden;
+}
+.backImage {
+  height: 40rem;
+  width: 60rem;
+  /* background-color: #fff; */
+  position: absolute;
+  top:-10%;
+  left: 50%;
+  transform: translateX(-50%) ;
+  transform-origin: top center;
+  z-index: 0; 
+}
+
+.backImage img{
+height: 100%;
+width: 100%;
+object-fit: contain;
+transform: rotate(90deg);
+}
+.title {
+  font-size: 5rem;
+  color: rgba(0, 255, 255, 1);
+  letter-spacing: 2px;
+  display: inline-block;
+  position: relative;
+}
+
+.title::after,.title::before{
+  content:"";
+  position: absolute;
+  background-color: white;
+  height:5px;
+}
+
+.title::after{
+width:8rem;
+top:0;
+right: 3%;
+}
+.title::before{
+width:10rem;
+bottom: 0;
+}
+
+.imageBox {
+  width: 62rem;
+  height:45rem;
+  margin: 5rem auto;
+  border: 2px solid rgba(0, 255, 255, 0.5);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+.imageBox img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about2{
+height:100vh;
+width: 100%;
+background: linear-gradient(rgba(29, 147, 147, 1),rgba(4, 40, 40, 1),rgba(0, 0, 0, 1));
+padding: 4rem 2rem;
+position: relative;
+}
+.cards {
+ position: absolute;
+  top:-30%;
+  left:50%;
+  transform: translateX(-50%);
+  margin: 3rem auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  z-index: 3;
+}
+
+.card {
+  height:10rem;
+  width:60rem;
+  display: flex;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 0.5rem;
+  padding: 2rem 1rem;
+  gap: 5rem;
+}
+
+.card img {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.card p {
+  font-size: 1rem;
+  color: #ccc;
+}
+
+.contact {
+  margin-top: 20rem;
+}
+
+.contact h3 {
+  color: rgba(0, 255, 255, 1);
+  margin-bottom: 1rem;
+  font-weight: 600;
+  font-size: 2rem;
+  position: relative;
+}
+
+.contact h3::after ,.contact h3::before{
+  content:"";
+  position: absolute;
+  background-color: white;
+  height: 3px;
+}
+.contact h3::after{
+  width:3rem;
+  bottom: 0;
+  right:43%;
+}
+.contact h3::before{
+  width:3rem;
+   top: 0;
+
+}
+.icons {
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+  font-size: 1.8rem;
+}
+
+.message {
+  margin-top: 3rem;
+}
+
+.message h3 {
+  color: rgba(0, 255, 255, 1);
+  font-weight: 600;
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  position: relative;
+}
+
+.message h3::after ,.message h3::before{
+  content:"";
+  position: absolute;
+  background-color: white;
+  height: 3px;
+}
+.message h3::after{
+  width:3rem;
+  bottom:0;
+  right:40.5%;
+}
+.message h3::before{
+  width:3rem;
+}
+.message p {
+  color: #fff;
+  font-size: 2rem;
+  width:40rem;
+  display: block;
+  margin: auto;
+}

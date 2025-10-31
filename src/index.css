@@ -1,0 +1,26 @@
+*{
+  padding:0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body,html{
+  height:100%;
+  width:100%;
+  overflow-x: hidden;
+}
+@font-face {
+  font-family: 'Bebas Neue';
+  src: url('./assets/Fonts/BebasNeue/Bebas_Neue.ttf') format('truetype');
+}
+
+
+@font-face {
+  font-family: 'Modak';
+  src: url('./assets/Fonts/Modak\,Poppins/') format('truetype');
+}
+
+@font-face {
+  font-family: 'Poppins';
+  src: url('./assets/Fonts/Poppins-Regular.ttf') format('truetype');
+}

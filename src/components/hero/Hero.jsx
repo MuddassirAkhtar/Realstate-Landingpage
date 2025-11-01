@@ -6,15 +6,27 @@ import pritam from "../../assets/Images/pritam.png"
 import recImage from "../../assets/Images/recImg.png"
 
 const Hero = () => {
+  const handleDownload = () => {
+    const link = document.createElement("a");
+    link.href = "/files/THASE WEBB.pdf"; 
+    link.download = "Thase-Webb-Resume.pdf"; 
+    link.click();
+  };
   return (
     <div className={styles.container}>
 
          
 
+           <div className={styles.experienceBorder}>
+            <div className={styles.experience}>
+            <h1>25+</h1>
+            <p>Years of Experience</p>
+           </div>
+           </div>
           <div className={styles.overLay}>
                     <div className={styles.nav}>
                               
-                                        <button>Download</button>
+                                        <button  onClick={handleDownload}>Download</button>
                                         <div className={styles.dotCont}>
                                                   <div className={styles.dot}></div>
                                                   <div className={styles.dot}></div>

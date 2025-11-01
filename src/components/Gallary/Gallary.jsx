@@ -2,7 +2,8 @@ import React from 'react'
 import { Swiper, SwiperSlide } from 'swiper/react';
 import 'swiper/css';
 import 'swiper/css/effect-coverflow';
-import 'swiper/css/pagination';
+import 'swiper/css/navigation';
+
 
 import styles from "./gallary.module.css"
 import gallayr1 from "../../assets/Images/gallary1.png"
@@ -12,7 +13,7 @@ import gallayr4 from "../../assets/Images/gallary4.png"
 import gallayr5 from "../../assets/Images/gallary5.png"
 
 
-import { EffectCoverflow, Pagination } from 'swiper/modules';
+import { EffectCoverflow, Navigation  } from 'swiper/modules';
 
 
 const Gallary = () => {
@@ -34,8 +35,8 @@ const Gallary = () => {
           modifier: 2,
           slideShadows: false,
         }}
-        pagination={true}
-        modules={[EffectCoverflow, Pagination]}
+        navigation={true}
+modules={[EffectCoverflow, Navigation]}
         className="mySwiper"
       >
         <SwiperSlide>

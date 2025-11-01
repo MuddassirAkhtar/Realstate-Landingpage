@@ -75,3 +75,11 @@ background: rgba(255, 255, 255, 0.015);
   backdrop-filter: blur(4px); 
   -webkit-backdrop-filter: blur(15px); 
 }
+@media((min-width:375px) and (max-width:631px) ){
+
+  .container{
+    display:none;
+  }
+
+
+}

@@ -41,7 +41,7 @@ object-fit: contain;
 transform: rotate(90deg);
 }
 .title {
-  font-size: 5rem;
+  font-size: 3rem;
   color: rgba(0, 255, 255, 1);
   letter-spacing: 2px;
   display: inline-block;
@@ -52,7 +52,7 @@ transform: rotate(90deg);
   content:"";
   position: absolute;
   background-color: white;
-  height:5px;
+  height:2px;
 }
 
 .title::after{
@@ -84,7 +84,7 @@ bottom: 0;
 }
 
 .about2{
-height:100vh;
+min-height:100vh;
 width: 100%;
 background: linear-gradient(rgba(29, 147, 147, 1),rgba(4, 40, 40, 1),rgba(0, 0, 0, 1));
 padding: 4rem 2rem;
@@ -114,8 +114,8 @@ position: relative;
 }
 
 .card img {
-  width: 4rem;
-  height: 4rem;
+  width:  8rem;
+  height: 8rem;
   border-radius: 50%;
   object-fit: cover;
 }
@@ -130,6 +130,7 @@ position: relative;
 
 .contact {
   margin-top: 20rem;
+  padding: 3rem ;
 }
 
 .contact h3 {
@@ -165,6 +166,7 @@ position: relative;
 
 .message {
   margin-top: 3rem;
+
 }
 
 .message h3 {
@@ -220,27 +222,28 @@ position: relative;
 }
 .backImage {
   height: 40rem;
-  width: 100%;
+  width: 90%;
   position: absolute;
   top:-20%;
   left: 50%;
   transform: translateX(-50%) ;
   transform-origin: top center;
   z-index: 0; 
+  overflow: hidden;
 }
 
 .backImage img{
-height: 100%;
+height: 80%;
 width: 100%;
 object-fit: contain;
 transform: rotate(90deg);
 }
 .title {
-  font-size: 2.5rem;
+  font-size: 1.5rem;
   color: rgba(0, 255, 255, 1);
   letter-spacing: 2px;
   display: inline-block;
-  margin-top: 2rem;
+  margin-top: 1rem;
   position: relative;
 }
 
@@ -276,7 +279,7 @@ bottom: 0;
 
 
 .about2{
-height:100vh;
+min-height:100vh;
 width: 100%;
 background: linear-gradient(rgba(29, 147, 147, 1),rgba(4, 40, 40, 1),rgba(0, 0, 0, 1));
 padding:  2rem 1rem;
@@ -354,6 +357,7 @@ position: relative;
 
 .message {
   margin-top: 1rem;
+  margin-bottom: 0.5rem;
 }
 
 .message h3 {

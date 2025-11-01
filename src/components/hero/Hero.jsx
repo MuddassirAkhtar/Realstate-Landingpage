@@ -17,11 +17,9 @@ const Hero = () => {
 
          
 
-           <div className={styles.experienceBorder}>
             <div className={styles.experience}>
             <h1>25+</h1>
             <p>Years of Experience</p>
-           </div>
            </div>
           <div className={styles.overLay}>
                     <div className={styles.nav}>
